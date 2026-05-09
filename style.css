@@ -1,0 +1,119 @@
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+    background:
+        radial-gradient(120% 70% at 50% 105%, rgba(20, 90, 48, 0.24), transparent 45%),
+        radial-gradient(90% 75% at 50% 12%, rgba(38, 84, 168, 0.22), transparent 46%),
+        linear-gradient(180deg, #071227 0%, #040a17 55%, #010309 100%);
+}
+
+.main-message {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 20;
+    margin: 0;
+    padding: 8px 16px;
+    font-size: clamp(20px, 2.8vw, 34px);
+    letter-spacing: 0.04em;
+    font-weight: 700;
+    color: #f8d7ff;
+    text-align: center;
+    text-shadow: 0 0 10px rgba(215, 134, 255, 0.85), 0 0 24px rgba(215, 134, 255, 0.45);
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* A mensagem so aparece quando o JS adiciona a classe "is-visible" no fim da animacao. */
+.main-message.is-visible {
+    animation: messageIn 1.2s ease forwards;
+}
+
+.container {
+    width: min(700px, 92vw);
+    margin: 0 auto;
+    filter: drop-shadow(0 18px 45px rgba(0, 0, 0, 0.55));
+}
+
+svg#flower-frame {
+    height: 94vh;
+    width: 100%;
+}
+
+#flower-frame .st0 {
+    fill: #ffd95c !important;
+    opacity: 0.9;
+}
+
+#flower-frame .st1 {
+    stroke: #13395f !important;
+    opacity: 0.55;
+}
+
+#flower-frame .st2 {
+    fill: #0f9a52 !important;
+}
+
+#flower-frame .st3,
+#flower-frame .st4,
+#flower-frame .st7 {
+    stroke: #1fc978 !important;
+}
+
+#flower-frame .st5,
+#flower-frame .st8,
+#flower-frame .st12 {
+    fill: #d2a0ff !important;
+}
+
+#flower-frame .st6,
+#flower-frame .st10,
+#flower-frame .st11 {
+    fill: #0c8d53 !important;
+}
+
+#flower-frame .st9 {
+    fill: #fff2be !important;
+}
+
+#flower-frame {
+    filter: drop-shadow(0 0 10px rgba(170, 117, 255, 0.35));
+}
+
+
+
+#Footer_group_1_,
+[id^=PinkFlowerGroup],
+[id^=BaseGroup] path,
+[id^=LeafGroup] path,
+path[id^=Stroke],
+g[id^=BudGroup] g[id^=BudGroup] g[id^=Bud],
+#Bud8_1_,
+#Bud10_1_,
+#Bud23_1_,
+#Bud26_1_,
+[id^=Dots],
+[id^=Flourish] {
+    visibility: hidden;
+}
+
+@keyframes messageIn {
+    from {
+        opacity: 0;
+        transform: translate(-50%, -54%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+}
